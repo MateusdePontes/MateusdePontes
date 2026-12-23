@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**MateusdePontes/MateusdePontes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou o Mateus 👋
 
-Here are some ideas to get you started:
+🎓 Estudante de Ciência da Computação na Universidade Veiga de Almeida (UVA).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tenho interesse em desenvolvimento de software, inteligência artificial e automação de processos.
+
+🚀 Estou constantemente aprendendo e desenvolvendo projetos para aprimorar minhas habilidades na programação.
+
+## 🛠️ Tecnologias e ferramentas
+
+- Java
+- Python
+- C
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
+- SQLite
+- Excel
+
+## 📚 Atualmente estudando
+
+- Desenvolvimento Back-end
+- APIs e integração de sistemas
+- Banco de dados
+- Estrutura de dados
+- Desenvolvimento de aplicações com Java e Python
+
+## 🎯 Objetivos
+
+Busco aprimorar meus conhecimentos em programação, desenvolver projetos práticos e conquistar oportunidades para iniciar minha carreira na área de tecnologia.
+
+## 📂 Projetos
+
+Confira meus repositórios para conhecer alguns dos projetos que estou desenvolvendo.
